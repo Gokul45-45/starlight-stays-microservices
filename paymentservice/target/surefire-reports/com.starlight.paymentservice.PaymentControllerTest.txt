@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.starlight.paymentservice.PaymentControllerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.021 s -- in com.starlight.paymentservice.PaymentControllerTest
